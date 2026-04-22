@@ -57,8 +57,8 @@ housing_df.to_csv(OUTPUT_FILE, index=False)
 print(f"File exported successfully to {OUTPUT_FILE}!")
 
 # 4. Database Push
-username = "root"
-password = quote_plus("HclGuviAiMl@2027") 
+username = "YOUR_USERNAME"
+password = quote_plus("YOUR_PASSWORD") 
 host = "localhost" 
 db_name = f"housing_data_{pd.Timestamp.now().strftime('%Y%m%d_%H%M%S')}"
 
